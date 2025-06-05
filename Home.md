@@ -2,32 +2,71 @@ Welcome to the Vaayu wiki!
 
 # Functional requirements
 - [x] Implement Heat recovery ventilation using off the shelf available resources
-     - Two way configurable DC fan that works in low ( > 0 'C) temperature
+     - Two way/reversible, low noise, speed controlled DC fan that works in low ( > 0 'C) temperature
      - fan capacity should be enough to have fresh air for 2 adults.
-- [x] Retro fit
+- [x] Retro fit. The HA must fit inside a 100mm ID (OD 103mm) PVC pipe. The pipe is rolled into 15 mm thick wall insulation. Minimum ventilation hole in the wall is therefore 130mm.
 - [x] Changeable filters for clean air using off the shelf filters 
 - [x] Defrosting capability using onboard heater
-- [x] follow common EU standards
+- [x] follow common EU standards for ventilation system
 - [x] 3D printable and injection moldable plastic design
 - [x] water resistant / avoidance design
 - [x] Smart thing, IoT capable using project Akashvani1
-- [ ] Air flow measurement feedback for filter change indication ?
+- [x] Easy access push buttons for setup and system reset
+- [x] clear indication (wide angles) for system status and mode of operation
+- [x] Easy assembly 
+- [ ] filter change indication ?
+    - Can I deduce the airflow changes using Tachometer feedback and PWM signal input ?
+    - Should there be a way to let system know that air filters have been changed ?
  
 - The system must have three different modes of operation that can be configured using onboard push button
     - [x] OFF mode. The ventilation is OFF i.e. heater and fan off
     - [x] Inlet only mode. i.e. the fan would transfer clean/filtered air from outside to inside the room
     - [x] Auto mode. i.e. based on temperature of heat accumulator and room temperature the system decide the mode of operation.
 
-- [x] A soft reset switch that would reboot the system.
-
-
+- [x] A soft reset push button that would reboot the system.
 
 # Electronics design requirements
-- [ ] single board design
+- [x] Two boards design for easy maintenance 
+   1) Controller board. Includes the Akashavani1 module with all the electronic drivers, push buttons and LEDs
+   2) Power supply SMPS board. i.e. Can be changed if it were to malfunction or require less or more power
+- [x] push in or screw terminal blocks for connections
+    - 2 pins 12volt and GND 
+    - 4 pins Fan connections Supply, GND, PWM, Tachometer
+    - 2 pins polyimide Heater
+    - 2 pins NTC for HA
+- [x] UART pins for control debug and may be firmware upload over UART
+- [x] 5 x 2 pin small JTAG header for SWD + SWO for board debugging and flashing
+- [x] Support for 2.4GHz wireless communication
+- [ ] Support for Sub GHz wireless communication ?
+    - Find/design a good place to put the Sub GHz antenna
 - LEDs and Push buttons
-    - [ ] Bi-color led for showing
+    - [x] 1 x Bi-color led for showing different operation mode.
+        - LED off for OFF mode
+        - LED green for Inlet mode
+        - LED Yellow for Auto mode
+    - [x] 2 x Push buttons for mode and System Reset 
+ 
 ## Electronics Calculations
 
 # Mechanical design requirements
+## Fan selection and calculation
+ - A reversible, low noise and speed controllable fan with working voltage 12. What should be the minimum airflow
+-------------
+### Facts
+ - An average adult requires 
+    - 19.3 liters/minute  = 0.0193 m3/minute for light work 
+    - 40 liters/minute  = 0.04 m3/minute for moderate work
+    - 59.2 liters/minute  = 0.06 m3/minute for heavy work
+ - This means per adult we would need at least 0.06 m3/minute (assuming higher side) air exchange
+ - **Ventilation standard (EU and ASHRAE) suggest to have 0.6 m3/minute per adult (10 liter/second/adult) air flow to have oxygen and remove VOCs and CO2, which is 10 times the air intake of heavy work for single adult.**  
+--------------
+### Assumption
+ - Assuming 2 adults in a 27 m3 room. The amount of air require for one adult is 10 liters/second (from ventilation standard EU and ASHRAE).
+   1 liter/second = 0.06 m3/minute
+   for 2 adults it is 1.2 m3/minute
+   The recommended air change rate is of 4 to 6 air change/hour for general spaces.
+   Air supply rate = Air change rate * Room volume.
+   For 4 air changes per hour this is 4 * 27 = 
+
 ## HA (Heat Accumulator) Design thoughts and physics
  
