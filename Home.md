@@ -69,4 +69,16 @@ Welcome to the Vaayu wiki!
 `Best fan for given constraint I could find is Sanyo Denki America Inc.'s MFG#: 9RF0912P1H001` [fan axial](https://www.digikey.com/en/products/detail/sanyo-denki-america-inc/9RF0912P1H001/7101919?s=N4IgTCBcDaIJwCUBiAGOBGMAFdAJFK6IAugL5A)
 
 ## HA (Heat Accumulator) Design thoughts and physics
- 
+### Purpose of an HA
+In order to perform HRV I need something that could store heat that can be extracted later on. Available HRV in the market uses alumina ceramic HA. From manufacturing point of view this is the better choice but for DIY I don't see how it could be made at home with required amount of precision. 
+  
+### Constraints and requirements
+- [x] Must fit in 100mm ID pipe with length < wall length - 10 cm
+- [x] Must be able to make using off the shelf materials
+- [x] Must be able to modify length, shape and size as per need
+- [x] weather resilient
+- [x] easy to maintain i.e. clean and possibly wash
+- [x] easy to install and remove
+- [x] embedded air filters that can be easily replaced
+- [x] embedded heater for defrosting and initial heating
+- [x] embedded NTC for measuring temperature of the HA
