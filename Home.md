@@ -91,3 +91,12 @@ In order to perform HRV I need something that could store heat that can be extra
 - So the questions are, how big the HA should be? What shape ? What type of heater and temperature sensor? where to install them?
 
 ### calculations
+- An aluminum pipe of 6mm OD and 4MM ID having length of 150mm weighs around 5.83 grams
+- There are 3 ways heat can be transferred, Conduction, Convection and Radiation. For this application I do not see radiation playing out anyway (except may be in minor heat losses). The conduction heat transfer would happen between heater and aluminum pips and in-between pipes. The convection heat transfer would happen from turbulent air flow from FAN. 
+- In order to achieve maximum heat transfer via conduction from heater and convection through air, aluminum pipes can be arranged in hexagonal pattern where each pipe is in contact with another 6 pipes around it.  
+- In order to fit this structure in the 100mm ID pipe, total of 211 pipes will be required (calculated practically in fusion360). Total weight of the aluminum block would be 211 * 5.83 grams = 1.23 Kg
+- In order to heat the block using only the 10watt heater to raise the temperature by 10 degrees how much time will it take?
+    - Time t (seconds) = Mass(Kg) * Specific heat capacity (J/kg.K) * Delta T (K) / Power(watt)
+    - It takes > 1107 seconds = 18.45 minutes to make a difference of 10 degrees
+- The steady state temperature of the aluminum block without heater or Fan would lay somewhere between(median) Room temperature and outside temperature. During Winter time the temperature outside could go as low as -20 'C but the room temperature would stay somewhere between 18 to 20 'C because of the heat exchangers. This means the minimum temperature the aluminum should go is -2 'C. This effect is result of temperature stacking and pressure difference cause by hot(inside) and cold(outside) air which would cause natural air exchange between the room and the outside atmosphere.  
+
