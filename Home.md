@@ -59,14 +59,14 @@ Welcome to the Vaayu wiki!
     - 59.2 liters/minute  = 0.06 m3/minute for heavy work
  - This means per adult we would need at least 0.06 m3/minute (assuming higher side) air exchange
  - **Ventilation standard (EU and ASHRAE) suggest to have 0.6 m3/minute per adult (10 liter/second/adult) air flow to have oxygen and remove VOCs and CO2, which is 10 times the air intake of heavy work for single adult.**  
+ - The recommended air change rate is of 4 to 6 air change/hour for general spaces as per [engineering toolbox](https://www.engineeringtoolbox.com/air-change-rate-room-d_867.html).
 --------------
 ### Assumption
- - Assuming 2 adults in a 27 m3 room. The amount of air require for one adult is 10 liters/second (from ventilation standard EU and ASHRAE).
-   1 liter/second = 0.06 m3/minute
-   for 2 adults it is 1.2 m3/minute
-   The recommended air change rate is of 4 to 6 air change/hour for general spaces.
-   Air supply rate = Air change rate * Room volume.
-   For 4 air changes per hour this is 4 * 27 = 
+ - The amount of air require for one adult is 0.6 m3/ minute (from ventilation standard EU and ASHRAE). For 2 adults it is 1.2 m3/minute
+ - for 3 x 3 x 3 meter = 27 m3 room the minimum air exchange would be,
+   Air supply rate = Air change rate * Room volume
+   For 4 air changes per hour this is (4 * 27)/60 = 1.8 m3/minute 
+`Best fan for given constraint I could find is Sanyo Denki America Inc.'s MFG#: 9RF0912P1H001` [fan axial](https://www.digikey.com/en/products/detail/sanyo-denki-america-inc/9RF0912P1H001/7101919?s=N4IgTCBcDaIJwCUBiAGOBGMAFdAJFK6IAugL5A)
 
 ## HA (Heat Accumulator) Design thoughts and physics
  
