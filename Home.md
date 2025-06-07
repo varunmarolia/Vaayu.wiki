@@ -84,6 +84,10 @@ In order to perform HRV I need something that could store heat that can be extra
 - [x] embedded NTC for measuring temperature of the HA
 
 ### Material
-- The thermal conductivity and specific heat capacity of alumina ceramic is 12 to 38.5 W/(m*K) and 421 - 955 J/(kg*K). Compare this with aluminum the thermal conductivity is 205-237 W/(m*K) and specific heat capacity is 900 J/(Kg*K). Clearly the thermal capacity of alumina is higher and conductivity is low. This means it takes longer to heat/cool the HA block made out of alumina ceramic and it stores more energy in smaller size than aluminum.
-- Aluminum has much higher thermal conductivity  
+- The thermal conductivity and specific heat capacity of alumina ceramic is 12 to 38.5 W/(m.K) and 421 - 955 J/(kg.K). Compare this with aluminum the thermal conductivity is 205-237 W/(m.K) and specific heat capacity is 900 J/(Kg.K). Clearly the thermal capacity of alumina is higher and conductivity is low. This means it takes longer to heat/cool the HA block made out of alumina ceramic and it stores more energy in smaller size than aluminum.
+- Aluminum has much higher thermal conductivity. meaning it will heat and cool(i.e. heat cold air) much faster.
 - Best off the shelf material I could find was aluminum pipe of 6 mm OD and 4mm ID diameter that can be cut to specific length cheaply available pipe cutter. 
+- HA made out of aluminum pipes has to be bigger than it's alumina ceramic counter part as the specific heat capacity of alumina ceramic is higher than aluminum.
+- So the questions are, how big the HA should be? What shape ? What type of heater and temperature sensor? where to install them?
+
+### calculations
