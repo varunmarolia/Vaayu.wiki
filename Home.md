@@ -103,16 +103,17 @@ In order to perform HRV I need something that could store heat that can be extra
 
 ### calculation of Conductive Heat transfer using heater via 
 - In order to heat the block using only the 10watt heater to raise the temperature by 10 degrees Celsius how much time will be required ?
-    - `Time t (seconds) = Mass(Kg) * Specific heat capacity (J/kg.K) * Delta T (K) / Power(watt)`
+    - `Time t (seconds) = Mass(Kg) x Specific heat capacity (J/kg.K) x Delta T (K) / Power(watt)`
     - It takes > 1107 seconds = 18.45 minutes to make a difference of 10 degrees
  
 ### calculation of Convective heat transfer
-- same equation `Time t (seconds) = Mass(Kg) * Specific heat capacity (J/kg.K) * Delta T (K) / Power(watt)` will apply but need to find Watt or Heat transfer rate(W) through convection.
-- using newtons law of cooling `Q (Heat transfer rate Watt) = h (convection heat transfer co-efficient). A (Surface area) * DeltaT(temperature difference of HA and RT)`
-- To find h I can use `h = C. V^n` V = air velocity while C and n are empirical constants. for air they are 5.7 and 0.8 accordingly.
+- same equation `Time t (seconds) = Mass(Kg) x Specific heat capacity (J/kg.K) x Delta T (K) / Power(watt)` will apply but need to find Watt or Heat transfer rate(W) through convection.
+- using newtons law of cooling `Q (Heat transfer rate Watt) = h (convection heat transfer co-efficient) x A (Surface area) x DeltaT(temperature difference of HA and RT)`
+- To find h I can use `h = C x V^n` V = air velocity while C and n are empirical constants. for air they are 5.7 and 0.8 accordingly.
 - To calculate air velocity in the 100 mm ID pipe and fan air volume rate of 1.2 m3/minute using ` V (air velocity) = Q (Volumetric flow rate) / A (cross sectional area)`for 100 mm  diameter, cross-sectional Area = pi . r ^ 2 = 0.00785 m^2 and Velocity  = 0.02 / 0.00785 = 2.55 m/s
 - Since the aluminum HA along with air filters will also act as resistance to air flow lets half the air speed for better estimation = 1.25 m/s
 - h is approx. = 5.7 x (1.25) ^ 0.8 = 7.2 W/m2.K
 - Surface area A for 400mm ID and 211 pipes would be L . 2 . pi . r  . 211 = 0.15 x 2 x 3.14 x 0.002 x 211 = 0.4 m2
 - Plugin all values with deltaT(difference between HA and RT) of 10'C Q = 7.2 x 0.4 x 10 = 28.8 Watt
 - time = 1.23 x 900 x 10 / 28.8 = 6.4 minutes 
+- In a nut shell it looks like longer the tubes are, higher the mass and total surface area which leads to higher heat transfer and lower heating time. Is that correct ? That sounds counter intuitive as it should take more thermal energy to heat the higher mass to achieve the same temperature difference due to higher heat capacitance ! Obviously surface area increases and therefore better heat transfer which offsets the heat required due to increased mass by some margin ! 
